@@ -1,1 +1,4 @@
-Welcome to the miso4208 wiki!
+##Integrantes del Grupo
+* Sergio Pardo
+* Pedro Salazar
+* María Arévalo
