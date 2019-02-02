@@ -14,6 +14,8 @@ En general la aplicación sirve para llevar un control de los gastos de uno o m�
 
 # Glucosio
 
+Se identifica como una aplicación movil que tiene como fin principal ayudar a los usuarios a manejar su diabetes y a recolectar información sobre esta enfermedad para futuras investigaciones.
+
 ## Funcionalidades
 
 * Crear un perfil para guardar los datos importantes como peso y nivel de azucar en la sangre.
