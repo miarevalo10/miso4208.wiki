@@ -14,4 +14,17 @@ En general la aplicación sirve para llevar un control de los gastos de uno o m�
 
 # Glucosio
 
-# Limesurvey
+# LimeSurvey
+Es una herramienta para realizar encuestas en línea.
+
+## Funcionalidades
+
+* Crear, importar, copiar y listar encuestas.
+* Configurar opciones generales, elementos de texto, visualización, presentación, participantes y notificaciones de una encuesta.
+* Agregar, eliminar, editar y listar preguntas de una encuesta.
+* Agregar, eliminar, editar y listar grupos de preguntas de una encuesta.
+* Reordenar preguntas.
+* Informe de participantes de una encuesta.
+* Agregar o editar archivos a la encuesta.
+* Listar encuestas activas.
+* Exportar estadísticas a archivos para herramientas como Excel, SPSS, R, Stata, CSV o PDF.
