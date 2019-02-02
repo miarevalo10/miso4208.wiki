@@ -28,3 +28,8 @@ Es una herramienta para realizar encuestas en línea.
 * Agregar o editar archivos a la encuesta.
 * Listar encuestas activas.
 * Exportar estadísticas a archivos para herramientas como Excel, SPSS, R, Stata, CSV o PDF.
+## Instalación
+Los requerimientos mínimos para la instalación que se encuentran en el [repositorio](https://github.com/LimeSurvey/LimeSurvey) son:
+* Apache >= 2.4 | nginx >= 1.1 | any other php-ready webserver
+* php >= 5.4* with mbstring and pdo-database drivers
+* mysql >= 5.5.3 | pgsql >= 9 | mariadb >= 5.5 | mssql >= 2005
