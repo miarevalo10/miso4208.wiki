@@ -33,4 +33,5 @@ Los requerimientos mínimos para la instalación que se encuentran en el [reposi
 * Apache >= 2.4 | nginx >= 1.1 | any other php-ready webserver
 * php >= 5.4* with mbstring and pdo-database drivers
 * mysql >= 5.5.3 | pgsql >= 9 | mariadb >= 5.5 | mssql >= 2005
+
 Luego de cumplir con estos requisitos mínimos la aplicación se puede instalar sin ningún problema.
