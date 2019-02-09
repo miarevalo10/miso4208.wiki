@@ -14,6 +14,20 @@ El personal con el que se cuenta para la implementación de pruebas es de 3 pers
 1. Alcance y resumen
      * Este documento está pensado para definir todo el ciclo de vida y los componentes de pruebas que van a ser realizados en torno a la aplicación Glucosio. Los responsables de leer y acatar este documento serán los desarrolladores y el equipo de QA para lograr obtener un producto de alta calidad y alta resiliencia.
 
+2. Como se desarrollaran las pruebas
+     * La principal categorización de las pruebas a realizar para la aplicación será entre pruebas unitarias, de integración y end-to-end. Tambien se añade un grupo de pruebas más a realizar que serán las pruebas de usabilidad, puesto que la aplicación se enfoca en un grupo específico de personas que pueden llegar a tener problemas de usabilidad con la aplicación, ya sea por sobrepeso, falta de extremidades, falta de movilidad, entre otros.
+     * Las pruebas unitarias deben ser responsabilidad de los programadores. Estos deben garantizar que la aplicación funciona como es esperado en el nivel atómico. Se espera tener una cobertura por lo menos del 90% en donde se encuentre incluido todo el código y funcionamiento crucial de los features principales de la aplicación. Seran realizadas con JUnit.
+     * Las pruebas de integración son responsabilidad del equipo de QA de tenerlos actualizados, pero es responsabilidad de los desarrolladores que antes de hacer entrega de una nueva versión se compruebe que pasen los test de integración. Como pruebas cruciales debe haber por lo menos una de cada uno de los features principales encontrados durante la etapa de exploración. Seran realizadas con Espresso.
+     * Las pruebas end-to-end serán responsabilidad completa del equipo de QA de hacerlas, ejecutarlas y mantenerlas. Esto será requisitio indispensable para dar aprobación a cualquier nueva versión de la aplicación. Seran realizadas sobre las pruebas de integración y con tecnología appium.
+     * Las pruebas de usabilidad tienen que tener a una persona que simule algunas de las discapacidades presentadas frecuentemente por diabéticos, para determinar si si es posible usar la aplicación bajo dichos términos.
+
+3. Ciclo de pruebas
+     * Como primer paso se entiende la creación de la estrategia de pruebas como el primer paso dentro del ciclo de pruebas.
+     * Dadas las restricciones presentadas en este documento se puede comenzar con el desarrollo de todas las pruebas que se deban implementar para dar satisfación a todos los constraints aquí presentados.
+     * Posterior mente se debe hacer la ejecución de las pruebas, en caso de error en alguna de ellas se debe detener la salida de la aplicación y encontrar de donde proviene el error. Los distintos niveles de pruebas que se van a manejar permiten saber con mayor exactitud en donde puede estar ubicado el problema.
+     * Finalmente se mira que se cumplan con todos los requisitos necesarios y de ser asi se libera la aplicación a la play store.
+     * Notese que este paso a paso es un ciclo, debido a que después de hacer la entrega final, los requerimientos a cumplir pueden cambiar y asi lo deberá hacer la estrategia de pruebas y todos los elementos posteriores.
+
 ## LimeSurvey
 
 La aplicación está construida con Yii PHP Framework, este framework usa PHPUnit para realizar pruebas unitarias y LimeSurvey tiene implementadas varias pruebas unitarias.
