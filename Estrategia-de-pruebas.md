@@ -9,6 +9,11 @@ El personal con el que se cuenta para la implementación de pruebas es de 3 pers
 
 ## Glucosio
 
+### Estrategia de pruebas
+
+1. Alcance y resumen
+     * Este documento está pensado para definir todo el ciclo de vida y los componentes de pruebas que van a ser realizados en torno a la aplicación Glucosio. Los responsables de leer y acatar este documento serán los desarrolladores y el equipo de QA para lograr obtener un producto de alta calidad y alta resiliencia.
+
 ## LimeSurvey
 
 La aplicación está construida con Yii PHP Framework, este framework usa PHPUnit para realizar pruebas unitarias y LimeSurvey tiene implementadas varias pruebas unitarias.
