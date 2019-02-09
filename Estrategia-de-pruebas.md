@@ -7,6 +7,21 @@ El personal con el que se cuenta para la implementación de pruebas es de 3 pers
 
 ## Car Report
 
+### Estrategia de pruebas
+1. Niveles de pruebas 
+* Se realizarán pruebas unitarias JUnit de las actividades principales de la aplicación. Esto con el objetivo de probar los componentes de manera aislada asegurando su correcto funcionamiento
+* Después se realizarán pruebas de integración donde se añadan diferentes registros y se verá cómo esto afecta la generación de reportes y
+* Finalmente se ejecutarán pruebas de sistema, end to end donde se probarán flujos completos de la aplicación. Se creará un carro y se le agregarán diversos consumos de gasolina y gastos varios. Además se probará la funcionalidad de recordatorios, simulando el paso del tiempo
+
+2. Funcionalidades a probar
+* Ingreso de consumo de gasolina
+* Ingreso de otros gastos
+* Reporte de consumo de gasolina
+* Reporte de precio de gasolina
+* Visualización de registros de consumo
+* Recordatorios programados
+
+
 ## Glucosio
 
 ### Estrategia de pruebas
