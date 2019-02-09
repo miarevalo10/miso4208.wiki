@@ -17,3 +17,4 @@ La aplicación está construida con Yii PHP Framework, este framework usa PHPUni
 
 * Pruebas de carga para evaluar la concurrencia de varios usuarios al responder una encuesta.
 * Realizar pruebas e2e de los escenarios más comunes.
+* Pruebas manuales para evaluar la usabilidad.
