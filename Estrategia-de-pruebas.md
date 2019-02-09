@@ -11,4 +11,6 @@ El personal con el que se cuenta para la implementación de pruebas es de 3 pers
 
 ## LimeSurvey
 
+La aplicación está construida con Yii PHP Framework, este framework usa PHPUnit para realizar pruebas unitarias y LimeSurvey tiene implementadas varias pruebas unitarias.
+
 ### Objetivos
