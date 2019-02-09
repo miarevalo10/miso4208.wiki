@@ -6,6 +6,7 @@ El personal con el que se cuenta para la implementación de pruebas es de 3 pers
 # Aplicaciones
 
 ## Car Report
+El objetivo de las pruebas en esta aplicación es encontrar la mayor cantidad de defectos en sus funcionalidades principales.
 
 ### Estrategia de pruebas
 1. Niveles de pruebas 
