@@ -1,1 +1,1 @@
-Arquitectura de la herramienta
+Arquitectura
