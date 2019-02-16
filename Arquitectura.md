@@ -1,5 +1,6 @@
 # Arquitectura
 
+![ArqGeneral](https://i.ibb.co/sss2yYx/Arq-General.png)
 La arquitectura propuesta para la suite de pruebas será una arquitectura por capas, donde el principal divisor entre las capas es el nivel de abstracción al cual se verán las pruebas.
 
 En un primer nivel se propone utilizar el popular lenguaje de marcado llamadon Gherkin para la documentación de las pruebas y proponer los niveles de aceptación, donde se seguirá un modelo simple de aceptación, el cual se ejemplifica a continuación:
