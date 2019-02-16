@@ -36,19 +36,16 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 # LimeSurvey
 Es una herramienta para realizar encuestas en línea.
 
-## Funcionalidades
+## Funcionalidades a probar
 
-* Crear, importar, copiar y listar encuestas.
-* Configurar opciones generales, elementos de texto, visualización, presentación, participantes y notificaciones de una encuesta.
-* Agregar, eliminar, editar y listar preguntas de una encuesta.
-* Agregar, eliminar, editar y listar grupos de preguntas de una encuesta.
-* Reordenar preguntas.
-* Informe de participantes de una encuesta.
-* Agregar o editar archivos a la encuesta.
-* Listar encuestas activas.
-* Crear, editar o eliminar cuotas.
-* Modificar plantillas de correo electrónico de invitación, recordatorio, confirmación y registro.
-* Exportar estadísticas a archivos para herramientas como Excel, SPSS, R, Stata, CSV o PDF.
+LimeSurvey tiene muchas funcionalidades, las que queremos validar por ser las de mayor uso en la creación de encuestas son:
+
+* Crear encuesta.
+* Listar encuesta.
+* Agregar grupo de preguntas a una encuesta.
+* Agregar pregunta a una encuesta.
+* Previsualizar encuesta.
+
 ## Instalación
 Los requerimientos mínimos para la instalación que se encuentran en el [repositorio](https://github.com/LimeSurvey/LimeSurvey) son:
 * Apache >= 2.4 | nginx >= 1.1 | any other php-ready webserver
