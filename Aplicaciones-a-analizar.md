@@ -44,6 +44,7 @@ LimeSurvey tiene muchas funcionalidades, las que queremos validar por ser las de
 * Listar encuesta.
 * Agregar grupo de preguntas a una encuesta.
 * Agregar pregunta a una encuesta.
+* Editar pregunta.
 * Previsualizar encuesta.
 
 ## Instalación
