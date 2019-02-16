@@ -1,7 +1,10 @@
 La estrategia de pruebas debe contemplar el presupuesto, la aplicación y el objetivo de las pruebas, el presupuesto es común para las aplicaciones que se probaran y cada aplicación tendrá objetivos de pruebas de acuerdo con el tipo de aplicación.
 
 # Presupuesto
-El personal con el que se cuenta para la implementación de pruebas es de 3 personas.
+Los recursos con los que se cuentan son:
+
+* 3 personas para diseñar, implementar y ejecutar las pruebas.
+* 12 horas del grupo cada semana para realizar las actividades.
 
 # Aplicaciones
 
