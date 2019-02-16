@@ -1,4 +1,4 @@
-Arquitectura
+# Arquitectura
 
 La arquitectura propuesta para la suite de pruebas será una arquitectura por capas, donde el principal divisor entre las capas es el nivel de abstracción al cual se verán las pruebas.
 
@@ -11,3 +11,6 @@ Como este es un lenguaje a muy alto nivel donde se asemeja bastante al lenguaje 
 El siguiente nivel al que se trabajaría es al nivel de las pruebas de código como tal. Las condiciones, ejecución y aserciones de cada uno de los casos determinados en la etapa de analisis. En el caso de las aplicaciones android seran hechas con Espresso y JUnit para las pruebas unitarias y con Appium para las pruebas de mas alto nivel. En el caso de la web sera con cypress.
 
 Por último, ya para la ejecución se propone JUnit como motor de ejecución puesto que android se maneja principalmente en Java y todo esta construido sobre este lenguaje.
+
+## Arquitectura Appium
+![Appium](https://ibb.co/nDPv6d4)
