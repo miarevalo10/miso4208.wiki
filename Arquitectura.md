@@ -13,4 +13,4 @@ El siguiente nivel al que se trabajaría es al nivel de las pruebas de código c
 Por último, ya para la ejecución se propone JUnit como motor de ejecución puesto que android se maneja principalmente en Java y todo esta construido sobre este lenguaje.
 
 ## Arquitectura Appium
-![Appium](https://ibb.co/nDPv6d4)
+![Appium](https://i.ibb.co/brbZQwY/Appium-Diagram.png)
