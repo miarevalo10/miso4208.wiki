@@ -1,3 +1,3 @@
 # Modelo de GUI:
 
-![](https://drive.google.com/drive/u/0/folders/1dg-WlD28vip872azOX9gZWDTT-I271XF)
+![gui glucosio](https://user-images.githubusercontent.com/16306421/53302422-eba94900-382b-11e9-9c63-abd07888609d.png)
