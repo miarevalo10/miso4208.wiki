@@ -90,4 +90,6 @@ Por otro lado, la aplicación tiene como foco principal a la población con diab
 
 # Arquitectura de la aplicación
 
+La aplicación en cuestión (Glucosio - android) sigue una estructura estandar MVP (Modelo-vista-presentador) para el manejo de las tareas que realiza. Posee diferentes modulos para manejar diferentes logicas, entre ellos esta la logica para analitycs, guardar datos en el telefono, recibir datos de un wearable, algoritmos de comprobación de distintos datos, etc...
 
+Dentro de las principales librerias que usa son las de soporte de android, recyclerview, cardview y butterknife para el binding de la UI con el codigo. Adicionalmente, para el testing, utiliza roboelectric, junit y espresso.
