@@ -9,7 +9,7 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 ## Funcionalidades
 
 * Crear un perfil para guardar los datos importantes como peso y nivel de azucar en la sangre.
-* Añadir reportes de: Nivel de glucosa en la sangre, lectura de HbA1c, peso corporal, presión arteriasl, cetonas y nivel de colesterol.
+* Añadir reportes de: Nivel de glucosa en la sangre, lectura de HbA1c, peso corporal, presión arterial, cetonas y nivel de colesterol.
 * Visualizar el historial de los diferentes reportes en los distintos indicadores.
 * Permite al usuario calcular el A1C
 * Perimte añadir y eliminar recordatorios, principalmente enfocados a la toma de medicamentos y al consumo de ciertos alimentos.
@@ -21,4 +21,7 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 * Al iniciar la aplicación pide permiso para mandar datos a google analytics.
 
 ## Uso
-* La aplicación puede ser usada de manera independiente o con un smart watch para mandar reportes de manera automatica y continua sobre el estado del usuario
+* La aplicación puede ser usada de manera independiente o con un smart watch para mandar reportes de manera automatica y continua sobre el estado del usuario.
+
+# Modelo de dominio
+
