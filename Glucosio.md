@@ -25,3 +25,52 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 
 # Modelo de dominio
 
+### Formulario de inicio para el usuario:
+*  Pais: Spinner
+*  Idioma: Spinner
+*  Edad: Campo de texto para numeros
+*  Sexo: Spinner
+*  Tipo de diabetes: Spinner
+*  Unidad de glucosa preferida: Spinner
+*  Compartir datos: Checkbox
+
+### Nivel de glucosa
+*  Nivel de glucosa - Campo de texto para numeros (mg/dl) (Tiene rango)
+*  Fecha: Android calendar
+*  Hora: Android clock
+*  Medido: Spinner
+*  Observaciones: Campo de texto
+
+Lectura de HB1AC
+*  HB1AC: Campo de texto para numeros (no verifica)
+*  Fecha: Android calendar
+*  Hora: Android clock
+
+Peso corporal
+*  Peso: Campo de texto para numeros (no verifica)
+*  Fecha: Android calendar
+*  Hora: Android clock
+
+Presion arterial
+*  minima/maxima: Campo de texto para numeros (no verifica)
+*  Fecha: Android calendar
+*  Hora: Android clock
+
+Cetonas
+*  Cetonas: Campo de texto para numeros (no verifica)
+*  Fecha: Android calendar
+*  Hora: Android clock
+
+nivel de colesterol
+*  Colestero total: Campo de texto para numeros (mg/dl) (no verifica)
+*  Colestero LDL: Campo de texto para numeros (mg/dl) (no verifica)
+*  Colestero HDL: Campo de texto para numeros (mg/dl) (no verifica)
+*  Fecha: Android calendar
+*  Hora: Android clock
+
+Calculador de A1c
+*  Nivel medio de glucosa: Campo de texto para numeros (mg/dl) (no verifica)
+
+Recordatorios
+*  Label: Campo de texto (no puede ser vacio)
+*  Hora: Android clock
