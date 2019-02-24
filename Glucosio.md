@@ -79,3 +79,9 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 ### Recordatorios
 *  Label: Campo de texto (no puede ser vacio)
 *  Hora: Android clock
+
+# Modelo contextual
+
+Teniendo en cuenta que la aplicación sirve principalmente para tener un historial de diferentes mediciones relacionadas con la salud se espera que la situación normal en la que se haga uso de la aplicación sea principalmente en interiores justo después de haberse realizado una de las pruebas medicas para determinar el estado de salud.
+
+Por otro lado, la aplicación tiene como foco principal a la población con diabetes, por lo tanto se debe tener en especial consideración las situaciones que estas pueden presentar al momento de usar la aplicación. La implicación mas común que está relacionada con el uso de una aplicación movil es la ceguera causada por la diabetes. También hay que tener en cuenta que cerca de un 9% de la población mundial padece de esta enfermedad por lo cual muy posiblemente personas mayores tambié entrarían dentro del grupo focal de la aplicación.
