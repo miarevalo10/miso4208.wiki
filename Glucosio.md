@@ -25,6 +25,11 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 
 # Modelo de dominio
 
+## Especificaciones de la aplicación:
+*  MinSDK = 24
+*  TargetSDK = 27
+*  Current version = 1.5.0 (43)
+
 ### Formulario de inicio para el usuario:
 *  Pais: Spinner
 *  Idioma: Spinner
