@@ -1,12 +1,14 @@
-# Modelo de GUI:
+# Exploración (Modelos de la aplicación)
+
+## Modelo de GUI:
 
 ![gui glucosio](https://user-images.githubusercontent.com/16306421/53302422-eba94900-382b-11e9-9c63-abd07888609d.png)
 
-# Modelo de uso:
+## Modelo de uso:
 
 Se identifica como una aplicación movil que tiene como fin principal ayudar a los usuarios a manejar su diabetes y a recolectar información sobre esta enfermedad para futuras investigaciones.
 
-## Funcionalidades
+### Funcionalidades
 
 * Crear un perfil para guardar los datos importantes como peso y nivel de azucar en la sangre.
 * Añadir reportes de: Nivel de glucosa en la sangre, lectura de HbA1c, peso corporal, presión arterial, cetonas y nivel de colesterol.
@@ -17,15 +19,15 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 * Permite donar a la aplicación, puesto que es totalmente gratis y no maneja ningún tipo de publicidad.
 * Permite invitar a amigos a usar la aplicación.
 
-## Permisos
+### Permisos
 * Al iniciar la aplicación pide permiso para mandar datos a google analytics.
 
-## Uso
+### Uso
 * La aplicación puede ser usada de manera independiente o con un smart watch para mandar reportes de manera automatica y continua sobre el estado del usuario.
 
-# Modelo de dominio
+## Modelo de dominio
 
-## Especificaciones de la aplicación:
+### Especificaciones de la aplicación:
 *  MinSDK = 24
 *  TargetSDK = 27
 *  Current version = 1.5.0 (43)
@@ -80,8 +82,12 @@ Se identifica como una aplicación movil que tiene como fin principal ayudar a l
 *  Label: Campo de texto (no puede ser vacio)
 *  Hora: Android clock
 
-# Modelo contextual
+## Modelo contextual
 
 Teniendo en cuenta que la aplicación sirve principalmente para tener un historial de diferentes mediciones relacionadas con la salud se espera que la situación normal en la que se haga uso de la aplicación sea principalmente en interiores justo después de haberse realizado una de las pruebas medicas para determinar el estado de salud.
 
 Por otro lado, la aplicación tiene como foco principal a la población con diabetes, por lo tanto se debe tener en especial consideración las situaciones que estas pueden presentar al momento de usar la aplicación. La implicación mas común que está relacionada con el uso de una aplicación movil es la ceguera causada por la diabetes. También hay que tener en cuenta que cerca de un 9% de la población mundial padece de esta enfermedad por lo cual muy posiblemente personas mayores tambié entrarían dentro del grupo focal de la aplicación.
+
+# Arquitectura de la aplicación
+
+
