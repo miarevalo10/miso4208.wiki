@@ -40,19 +40,13 @@ El objetivo de las pruebas en esta aplicación es encontrar la mayor cantidad de
      * Las pruebas end-to-end serán responsabilidad completa del equipo de QA de hacerlas, ejecutarlas y mantenerlas. Esto será requisitio indispensable para dar aprobación a cualquier nueva versión de la aplicación. Seran realizadas sobre las pruebas de integración y con tecnología appium.
      * Las pruebas de usabilidad tienen que tener a una persona que simule algunas de las discapacidades presentadas frecuentemente por diabéticos, para determinar si si es posible usar la aplicación bajo dichos términos.
 
-3. Ciclo de pruebas
-     * Como primer paso se entiende la creación de la estrategia de pruebas como el primer paso dentro del ciclo de pruebas.
-     * Dadas las restricciones presentadas en este documento se puede comenzar con el desarrollo de todas las pruebas que se deban implementar para dar satisfación a todos los constraints aquí presentados.
-     * Posterior mente se debe hacer la ejecución de las pruebas, en caso de error en alguna de ellas se debe detener la salida de la aplicación y encontrar de donde proviene el error. Los distintos niveles de pruebas que se van a manejar permiten saber con mayor exactitud en donde puede estar ubicado el problema.
-     * Finalmente se mira que se cumplan con todos los requisitos necesarios y de ser asi se libera la aplicación a la play store.
-     * Notese que este paso a paso es un ciclo, debido a que después de hacer la entrega final, los requerimientos a cumplir pueden cambiar y asi lo deberá hacer la estrategia de pruebas y todos los elementos posteriores.
-
-4. Funcionalidades a probar
+3. Funcionalidades a probar
 * Crear un perfil para guardar los datos importantes como peso y nivel de azucar en la sangre.
 * Añadir reportes de: Nivel de glucosa en la sangre, lectura de HbA1c, peso corporal, presión arteriasl, cetonas y nivel de colesterol.
 * Visualizar el historial de los diferentes reportes en los distintos indicadores.
 * Permite al usuario calcular el A1C
 * Perimte añadir y eliminar recordatorios, principalmente enfocados a la toma de medicamentos y al consumo de ciertos alimentos.
+
 ## LimeSurvey
 
 La aplicación está construida con Yii PHP Framework, este framework usa PHPUnit para realizar pruebas unitarias y LimeSurvey tiene implementadas varias pruebas unitarias.
