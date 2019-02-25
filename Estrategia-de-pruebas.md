@@ -33,12 +33,8 @@ El objetivo de las pruebas en esta aplicación es encontrar la mayor cantidad de
 1. Alcance y resumen
      * Este documento está pensado para definir todo el ciclo de vida y los componentes de pruebas que van a ser realizados en torno a la aplicación Glucosio. Los responsables de leer y acatar este documento serán los desarrolladores y el equipo de QA para lograr obtener un producto de alta calidad y alta resiliencia.
 
-2. Como se desarrollaran las pruebas
-     * La principal categorización de las pruebas a realizar para la aplicación será entre pruebas unitarias, de integración y end-to-end. Tambien se añade un grupo de pruebas más a realizar que serán las pruebas de usabilidad, puesto que la aplicación se enfoca en un grupo específico de personas que pueden llegar a tener problemas de usabilidad con la aplicación, ya sea por sobrepeso, falta de extremidades, falta de movilidad, entre otros.
-     * Las pruebas unitarias deben ser responsabilidad de los programadores. Estos deben garantizar que la aplicación funciona como es esperado en el nivel atómico. Se espera tener una cobertura por lo menos del 90% en donde se encuentre incluido todo el código y funcionamiento crucial de los features principales de la aplicación. Seran realizadas con JUnit.
-     * Las pruebas de integración son responsabilidad del equipo de QA de tenerlos actualizados, pero es responsabilidad de los desarrolladores que antes de hacer entrega de una nueva versión se compruebe que pasen los test de integración. Como pruebas cruciales debe haber por lo menos una de cada uno de los features principales encontrados durante la etapa de exploración. Seran realizadas con Espresso.
-     * Las pruebas end-to-end serán responsabilidad completa del equipo de QA de hacerlas, ejecutarlas y mantenerlas. Esto será requisitio indispensable para dar aprobación a cualquier nueva versión de la aplicación. Seran realizadas sobre las pruebas de integración y con tecnología appium.
-     * Las pruebas de usabilidad tienen que tener a una persona que simule algunas de las discapacidades presentadas frecuentemente por diabéticos, para determinar si si es posible usar la aplicación bajo dichos términos.
+2. Testing 
+Los tipos de pruebas a realizar serán, por el momento, E2E sobre las funcionalidades principales de la aplicación y random testing sobre la interfaz de la aplicación.
 
 3. Funcionalidades a probar
 * Crear un perfil para guardar los datos importantes como peso y nivel de azucar en la sangre.
@@ -46,6 +42,9 @@ El objetivo de las pruebas en esta aplicación es encontrar la mayor cantidad de
 * Visualizar el historial de los diferentes reportes en los distintos indicadores.
 * Permite al usuario calcular el A1C
 * Perimte añadir y eliminar recordatorios, principalmente enfocados a la toma de medicamentos y al consumo de ciertos alimentos.
+
+4. Datos solicitados
+Para cada prueba a realizar se le pedira al usuario la versión de la aplicación,, el nombre de la aplicación nivel y tipo de prueba a hacer, cuantos eventos se deben realizar (si aplica) y las versiones de los dispositivos en los cuales se puede correr la aplicación.
 
 ## LimeSurvey
 
