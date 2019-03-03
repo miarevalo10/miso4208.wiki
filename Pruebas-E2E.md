@@ -21,6 +21,7 @@
 
 Las pruebas fueron implementadas en Cypress ([Script de pruebas](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/cypress/cypress/integration/e2e-spec.js)).
 
+![Resultado de las pruebas ejecutadas.](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/screenshots/e2e.png)
 
 
 
