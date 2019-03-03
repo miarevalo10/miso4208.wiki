@@ -19,7 +19,8 @@
 
 ## Ejecución
 
-Al finalizar la ejecución del [Script de pruebas] (https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/cypress/cypress/integration/e2e-spec.js) todas las pruebas salieron exitosas.
+Las pruebas fueron implementadas en Cypress ([Script de pruebas](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/cypress/cypress/integration/e2e-spec.js)).
+
 
 
 
