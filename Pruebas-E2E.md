@@ -4,7 +4,7 @@
 
 ## Video
 
-![End 2 end video of glucosio](https://user-images.githubusercontent.com/16306421/53707611-b2f60a80-3dfd-11e9-9e7d-7c5f8df7d60c.gif)
+![End 2 end video of glucosio](https://user-images.githubusercontent.com/16306421/53707945-264c4c00-3dff-11e9-9a9a-8c81966f682e.gif)
 
 ## Escenarios
 
