@@ -13,8 +13,20 @@ Es una herramienta para realizar encuestas en línea, cuenta con estadísticas y
 * Agregar o editar archivos a la encuesta.
 * Listar encuestas activas.
 * Crear, editar o eliminar cuotas.
+* Activar encuesta.
 * Modificar plantillas de correo electrónico de invitación, recordatorio, confirmación y registro.
 * Exportar estadísticas a archivos para herramientas como Excel, SPSS, R, Stata, CSV o PDF.
+* Mostrar resumen de la encuesta.
+* Previsualizar encuesta.
+* Definir participantes en la encuesta.
+* Definir política de datos.
+* Configuración de notificaciones.
+* Configuración de publicación y control de acceso de la encuesta.
+* Configurar la aplicación.
+* Configurar el correo del administrador.
+* Configuración de seguridad.
+* Configuración general de tamaño de letra en web y PDF.
+* Configuración de idioma.
 
 ## Instalación
 Los requerimientos mínimos para la instalación que se encuentran en el [repositorio](https://github.com/LimeSurvey/LimeSurvey) son:
@@ -25,7 +37,7 @@ Los requerimientos mínimos para la instalación que se encuentran en el [reposi
 ## Modelo de dominio
 El modelo de dominio está en la documentación oficial de LimeSurvey en el documento [Database Layout](https://manual.limesurvey.org/LimeSurvey_2.5_database_layout_documentation).
 
-# Arquitectura de la aplicación
+## Arquitectura de la aplicación
 La aplicación usa el patrón de arquitectura modelo-vista-controlador (MVC) y el framework Yii PHP. La construcción esta segmentada en admin y survey de acuerdo a dos roles que tiene la aplicación.
 
 En cuanto a las pruebas ([documentación de LimeSurvey](https://manual.limesurvey.org/Regression_and_unit_tests)), usan PHP Unit, Selenium, Headless Firefox y Facebook Web Driver.
