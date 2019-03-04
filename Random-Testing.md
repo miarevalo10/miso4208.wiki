@@ -1,5 +1,7 @@
 # Car Report
-
+La ejecución de random testing se realizó con monkey
+![Car report random](https://github.com/miarevalo10/miso4208/blob/master/CarReport/CarReport.gif)
+![Car report error](https://github.com/miarevalo10/miso4208/blob/master/CarReport/CarReportError2.gif)
 # Glucosio
 
 # LimeSurvey
