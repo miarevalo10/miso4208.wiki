@@ -2,6 +2,29 @@
 
 # Glucosio
 
+## Video
+
+![End 2 end video of glucosio](https://user-images.githubusercontent.com/16306421/53707611-b2f60a80-3dfd-11e9-9e7d-7c5f8df7d60c.gif)
+
+## Escenarios
+
+* Creación de cuenta
+* Agregar nuevo registro
+  * Nuevo registro de nivel de glucosa en la sangre
+  * Nuevo registro de lectura de HB1AC
+  * Nuevo registro de peso corporal
+  * Nuevo registro de presión arterial
+  * Nuevo registro de Cetonas
+  * Nuevo registro de Nivel de colesterol
+* Ver grafica de registros
+* Calculadora de A1C
+* Guardar registro de A1C
+* Crear correctamente un recordatorio
+
+## Hallazgos
+
+Se encontro que el funcionamiento de los principales requerimientos de la aplicación funcionan bien de manera atomica. Puede que se necesite un test mas extensivo que prueba el funcionamiento de la aplicación con multiples registros, pero en general todo funciona como deberia y no se observa ningun bug de la UI tampoco.
+
 # LimeSurvey
 
 ## Escenarios
