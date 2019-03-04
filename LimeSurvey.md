@@ -1,5 +1,3 @@
-# Exploración (Modelos de la aplicación)
-
 ## Modelo de uso
 
 Es una herramienta para realizar encuestas en línea, cuenta con estadísticas y envío de invitaciones para responder la encuesta.
