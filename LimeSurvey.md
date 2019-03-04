@@ -1,16 +1,22 @@
 # Exploración (Modelos de la aplicación)
 
-## Modelo de GUI:
+## Modelo de uso
 
-
-
-## Modelo de uso:
-
-
+Es una herramienta para realizar encuestas en línea, cuenta con estadísticas y envío de invitaciones para responder la encuesta.
 
 ### Funcionalidades
 
-
+* Crear, importar, copiar y listar encuestas.
+* Configurar opciones generales, elementos de texto, visualización, presentación, participantes y notificaciones de una encuesta.
+* Agregar, eliminar, editar y listar grupos de preguntas de una encuesta.
+* Agregar, eliminar, editar y listar preguntas de una encuesta.
+* Reordenar preguntas.
+* Informe de participantes de una encuesta.
+* Agregar o editar archivos a la encuesta.
+* Listar encuestas activas.
+* Crear, editar o eliminar cuotas.
+* Modificar plantillas de correo electrónico de invitación, recordatorio, confirmación y registro.
+* Exportar estadísticas a archivos para herramientas como Excel, SPSS, R, Stata, CSV o PDF.
 
 ## Instalación
 Los requerimientos mínimos para la instalación que se encuentran en el [repositorio](https://github.com/LimeSurvey/LimeSurvey) son:
