@@ -13,3 +13,9 @@ En general la aplicación sirve para llevar un control de los gastos de uno o m�
 ### Permisos
 * Se deben otorgar permisos para leer y escribir en la tarjeta SD para guardar los reportes CSV.
 * Permisos a las cuentas de Dropbox/Drive/WebDAV
+
+### Modelo de dominio
+#### Especificaciones de la aplicación
+* MinSDK=15
+* TargetDK=28
+* Version=3.25.0
