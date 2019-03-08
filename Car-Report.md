@@ -19,3 +19,21 @@ En general la aplicación sirve para llevar un control de los gastos de uno o m�
 * MinSDK=15
 * TargetDK=28
 * Version=3.25.0
+
+#### Formulario crear carro
+* Name: Campo de texto (validación de no estar vacío, no tiene límite de caracteres)
+* Initial mileage: Campo numérico
+* Color in reports: Componente personalizado para seleccionar colores
+* Suspend: Checkbox
+
+#### Formulario Add refueling
+* Total distance [km]: Campo numérico (validación mayor a 0, no tiene límite de caracteres)
+* Volume [l]: Campo numérico (Validación mayor a 0, no tiene límite de caracteres)
+* Fuel type: Spinner
+* Partial: Checkbox
+* Total price: Campo numérico
+* Date: Calendario
+* Time: Reloj (distingue am, pm)
+* Note: Campo de texto
+* Car: Spinner (para seleccionar el carro correspondiente al refuel)
+
