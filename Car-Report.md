@@ -1,5 +1,6 @@
 ## Exploración (modelos de la aplicación)
 ### Modelo de GUI
+![CarReportGUI](https://github.com/miarevalo10/miso4208/blob/master/CarReport/CarReportGUI.png)
 ### Modelo de Uso
 En general la aplicación sirve para llevar un control de los gastos de uno o más carros. Se puede diferenciar cada gasto y generar diversos reportes.
 #### Funcionalidades
