@@ -37,3 +37,28 @@ En general la aplicación sirve para llevar un control de los gastos de uno o m�
 * Note: Campo de texto
 * Car: Spinner (para seleccionar el carro correspondiente al refuel)
 
+#### Formulario otros gastos
+* Title: Campo de texto
+* Total distance: Campo numérico
+* Price: Campo numérico (validación mayor a 0)
+* Date: Calendario
+* Time: Reloj (distingue am, pm)
+* Recurrence: Spinner
+* Note: Campo de texto
+* Car: Spinner (para seleccionar el carro correspondiente al gasto)
+
+#### Formulario añadir otros ingresos
+* Title: Campo de texto
+* Total distance: Campo numérico
+* Price: Campo numérico (validación mayor a 0)
+* Date: Calendario
+* Time: Reloj (distingue am, pm)
+* Recurrence: Spinner
+* Note: Campo de texto
+* Car: Spinner (para seleccionar el carro correspondiente al gasto)
+
+#### Calculator
+* Conversion: Spinner para elegir que se desea convertir
+* Campo para ingresar números
+
+
