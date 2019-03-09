@@ -1,4 +1,76 @@
 # Car Report
+Las pruebas fueron implementadas en calabash ([Código fuente](https://github.com/miarevalo10/miso4208/tree/master/CarReport/BDT/features))
+## Create car
+```
+Feature: Create a car
+
+  @reset
+  Scenario: Create a car with empty fields
+     When I press view with id "btn_create_car"
+     Then I see "ADD CAR"
+     When I press view with id "menu_save"
+     Then I see "Must not be empty"
+
+  @reset
+  Scenario: Create a car succesfully
+    When I press "Create a car"
+    Then I see "ADD CAR"
+    Then I enter text "BDD Test" into field with id "edt_name"
+    Then I enter text "666" into field with id "edt_initial_mileage"
+    When I press view with id "menu_save"
+    Then I see "Reports" 
+```
+
+
+## Add refuel
+```
+Feature: Create a refuel register
+ 
+  Scenario: Create a refuel register correctly
+    When I press fab
+    Then I see "Refueling"
+    When I press "Refueling"
+    Then I see "Add refueling"
+    Then I enter text "12345" into field with id "edt_mileage"
+    Then I enter text "45" into field with id "edt_volume"
+    Then I enter text "55" into field with id "edt_price"
+    Then I press view with id "menu_save"
+    When I swipe left
+    Then I press "BDD Test"
+    Then I should see "12345km"
+    Then I should see "35.00"
+    Then I should see "55.00"
+
+  Scenario: Create a refuel register with empty fields
+    When I press fab
+    Then I see "Refueling"
+    When I press "Refueling"
+    Then I see "Add refueling"
+    When I press view with id "menu_save"
+    Then I should see "Has to be greater 0"
+```
+
+## Add other expenditure
+Feature: Create an other expenditure register
+```
+  Scenario: Create an other expenditure correctly
+    When I press fab
+    Then I should see "Other expenditure"
+    When I press "Other expenditure"
+    Then I should see "Add other expenditure"
+    Then I enter text "Expenditure BDD" into field with id "edt_title"
+    Then I enter text "200" into field with id "edt_mileage"
+    Then I enter text "666" into field with id "edt_price"
+    Then I press view with id "menu_save"
+    When I swipe left
+    Then I wait to see "BDD Test"
+    Then I press "BDD Test"
+    Then I should see "Other Expenditures"
+    Then I press "Other Expenditures"
+    Then I should see "Expenditure BDD"
+    Then I should see "200"
+    Then I should see "666.00"
+```
 
 # Glucosio
 
