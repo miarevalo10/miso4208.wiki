@@ -6,6 +6,7 @@
 Las pruebas fueron implementadas en Cypress ([Código fuente](https://github.com/miarevalo10/miso4208/tree/master/LimeSurvey/cucumber-cypress))
 
 La definición de los escenarios se encuentra [aquí](https://github.com/miarevalo10/miso4208/tree/master/LimeSurvey/cucumber-cypress/cypress/integration)
+
 La implementación de los pasos en Cypress se encuentra [aquí](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/cucumber-cypress/cypress/support/step_definitions/steps.js)
 
 ## Login
