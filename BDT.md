@@ -3,6 +3,10 @@
 # Glucosio
 
 # LimeSurvey
+Las pruebas fueron implementadas en Cypress ([Código fuente](https://github.com/miarevalo10/miso4208/tree/master/LimeSurvey/cucumber-cypress))
+
+La definición de los escenarios se encuentra [aquí](https://github.com/miarevalo10/miso4208/tree/master/LimeSurvey/cucumber-cypress/cypress/integration)
+La implementación de los pasos en Cypress se encuentra [aquí](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/cucumber-cypress/cypress/support/step_definitions/steps.js)
 
 ## Login
 ```
@@ -22,7 +26,7 @@ Scenario: Login failed
     When I press button name "login_submit"
     Then I see the message "¡Nombre de usuario y/o contraseña incorrectos!"
 ```
-
+![Ejecución de las pruebas BDT del login](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/screenshots/bdd_login.gif)
 
 ## Crear encuesta
 ```
@@ -35,6 +39,7 @@ Scenario: Create a survey
     When I press button "save-form-button"
     Then I expect to see survey details
 ```
+![Ejecución de las pruebas BDT de la creación de una encuesta](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/screenshots/bdd_create_survey.gif)
 
 ## Buscar encuesta
 ```
@@ -54,3 +59,4 @@ Scenario: Search a survey without results
     When I press input name "yt0"
     Then Search table shows "Ninguna encuesta encontrada"
 ```
+![Ejecución de las pruebas BDT de la búsqueda de una encuesta](https://github.com/miarevalo10/miso4208/blob/master/LimeSurvey/screenshots/bdd_search_survey.gif)
